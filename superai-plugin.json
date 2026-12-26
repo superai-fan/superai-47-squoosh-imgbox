@@ -1,0 +1,30 @@
+{
+  "id": "superai-47",
+  "slug": "squoosh-imgbox",
+  "name_en": "SuperAI PixelShrink Studio",
+  "name_zh": "SuperAI 极速图压箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "Apache-2.0",
+  "intent_tags": [
+    "image",
+    "compression",
+    "avif",
+    "webp",
+    "privacy",
+    "图片压缩",
+    "格式转换",
+    "去EXIF"
+  ],
+  "summary_en": "Offline batch image compressor supporting AVIF, WebP, and MozJPEG transcoding with one-click EXIF metadata stripping.",
+  "summary_zh": "离线批量图片极限压缩、AVIF/WebP 互转与隐私 EXIF 信息一键抹除工具箱。",
+  "homepage": "https://superai.fan/plugins/squoosh-imgbox",
+  "repository": "https://github.com/superai-fan/superai-47-squoosh-imgbox",
+  "zero_trust_verified": true
+}
